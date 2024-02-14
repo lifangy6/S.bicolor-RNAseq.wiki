@@ -1,0 +1,22 @@
+# Scratch Disk Purging
+
+Check the change time:
+```
+ls -lu 
+```
+
+Recursively `touch` files (update ctime):
+```
+find /path/to/directory -type f -exec touch -a {} +
+```
+
+# Moving Data
+First, `cd` to the desired folder under system command:
+```
+cd Sbicolor_transfer
+```
+
+Use `scp` to copy the data from niagara to local:
+```
+scp file USERNAME@niagara.scinet.utoronot.ca:/scratch/n/nprovart/USERNAME/ .
+```
