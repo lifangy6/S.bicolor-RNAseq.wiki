@@ -1,5 +1,12 @@
 # SciNet Niagara
 
+## Slurm Job
+
+Use `sbatch` to submit a job:
+```
+sbatch job_script.sh
+```
+
 ## Scratch Disk Purging
 
 Check the change time:
