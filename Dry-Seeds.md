@@ -26,3 +26,7 @@ Read 470985 spots for SRR000001
 Written 470985 spots for SRR000001
 ```
 
+Use `fastq-dump` to convert and split paired-end fastq files:
+```
+$ fastq-dump --split-files SRR000001
+```
