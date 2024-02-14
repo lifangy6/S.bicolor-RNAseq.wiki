@@ -19,9 +19,9 @@ $ prefetch SRR000001
 2016-12-01T15:52:22 prefetch.2.8.0: 1) 'SRR000001' was downloaded successfully
 ```
 
-Use `sff-dump` to convert file to fastq:
+Use `fastq-dump` to convert file to fastq:
 ```
-$ sff-dump SRR000001
+$ fastq-dump SRR000001
 Read 470985 spots for SRR000001
 Written 470985 spots for SRR000001
 ```
