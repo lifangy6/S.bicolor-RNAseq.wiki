@@ -1,4 +1,6 @@
-# Scratch Disk Purging
+# SciNet Niagara
+
+## Scratch Disk Purging
 
 Check the change time:
 ```
@@ -10,7 +12,7 @@ Recursively `touch` files (update ctime):
 find /path/to/directory -type f -exec touch -a {} +
 ```
 
-# Moving Data
+## Moving Data
 First, `cd` to the desired folder under system command:
 ```
 cd Sbicolor_transfer
