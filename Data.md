@@ -1,4 +1,45 @@
-# Dry Seeds Data Overview
+# 1. Seeding, Planting & Sampling
+
+
+## 1.1 Growth Conditions
+
+
+### 1.1.1 Seed Imbibition
+
+|                                           |                                                   |
+|-------------------------------------------|---------------------------------------------------|
+| Number of seeds                           | 10 seeds/bed                                      |
+| Bed composition                           | paper pulp 1.2 g + water 2.7 mL in a polymer dish |
+| Light control                             | 16 hours ON / 8 hours OFF                         |
+| Photosynthetic photon flux density (PPFD) | 100 μmol m^-2 s^-1                                |
+| Temperature                               | 28°C                                              |
+
+
+### 1.1.2 Growth in Pod
+
+|                                           |                                                                                                     |
+|-------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| Pod size                                  | φ70mm                                                                                               |
+| Number of seeds                           | 1 seed /pod                                                                                         |
+| Soil composition                          | Culture soil (Sakata Super Mix, Sakata Seed Co., Tokyo, Japan): Vermiculite mixed at a ratio of 2:1 |
+| Nutrient                                  | 1000-fold diluted HYPONEX 3L added to soil 6 L                                                      |
+| Light control                             | 16 hours ON/ 8 hours OFF                                                                            |
+| Photosynthetic photon flux density (PPFD) | 80 μmol m^-2 s^-1                                                                                   |
+| Temperature                               | 28°C                                                                                                |
+
+
+## 1.2 Sampling Timeline
+
+|               |                                                                                                |
+|---------------|------------------------------------------------------------------------------------------------|
+| June 29, 2022 | Seeding                                                                                        |
+| June 30, 2022 | Sampling for 1-day imbibed seed RNAseq (3 seeds/condition x 3 replicates x 2 conditions)       |
+| July 4, 2022  | Replant into pod                                                                               |
+| July 28, 2022 | Sampling for 4th-week plant body RNAseq (1 individual/condition x 3 replicates x 2 conditions) |
+
+***
+
+# 2. Dry Seeds
 * Study: Gene expression analysis of Sorghum bicolor BTx623
 * [Seed reads from developmental atlas](https://www.ncbi.nlm.nih.gov/sra?term=(seed)%20AND%20SRA558539)
 
@@ -9,7 +50,7 @@
 | [SRX2775039](https://www.ncbi.nlm.nih.gov/sra/SRX2775039[accn]) | seed dry - 033-H03 | [SRR5493933](https://trace.ncbi.nlm.nih.gov/Traces?run=SRR5493933) | 24.2M | 7.3G       | 2.9Gb | 49.3% | 2017-05-02 |
 
 
-## SRA Toolkit Downloading
+## 2.1 SRA Toolkit Downloading
 Use `prefetch` to download a run, in this case over *https*:
 ```
 $ prefetch SRR000001
@@ -30,3 +71,10 @@ Use `fastq-dump` to convert and split paired-end fastq files:
 ```
 $ fastq-dump --split-files SRR000001
 ```
+
+***
+
+# 3. Phytozome
+Check [Phytozome S.bicolor v3.1.1](https://phytozome-next.jgi.doe.gov/info/Sbicolor_v3_1_1) website's *download* button for the following files:
+
+
