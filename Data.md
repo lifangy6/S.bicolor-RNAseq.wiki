@@ -1,12 +1,9 @@
-# 1. Seeding, Planting & Sampling
+# 1. Imbibied Seeds & Replanted Shoot
 
 
-## 1.1 Growth Conditions
+## 1.1 Imbibied Seeds
 
-
-### 1.1.1 Seed Imbibition
-
-|                                           |                                                   |
+| Seed Imbibition                           |                                                   |
 |-------------------------------------------|---------------------------------------------------|
 | Number of seeds                           | 10 seeds/bed                                      |
 | Bed composition                           | paper pulp 1.2 g + water 2.7 mL in a polymer dish |
@@ -14,10 +11,9 @@
 | Photosynthetic photon flux density (PPFD) | 100 μmol m^-2 s^-1                                |
 | Temperature                               | 28°C                                              |
 
+## 1.2 Replanted Shoot
 
-### 1.1.2 Growth in Pod
-
-|                                           |                                                                                                     |
+| Growth in Pod                             |                                                                                                     |
 |-------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | Pod size                                  | φ70mm                                                                                               |
 | Number of seeds                           | 1 seed /pod                                                                                         |
@@ -28,7 +24,7 @@
 | Temperature                               | 28°C                                                                                                |
 
 
-## 1.2 Sampling Timeline
+## 1.3 Sampling Timeline
 
 |               |                                                                                                |
 |---------------|------------------------------------------------------------------------------------------------|
