@@ -1,4 +1,4 @@
-# Data Overview
+# Dry Seeds Data Overview
 * Study: Gene expression analysis of Sorghum bicolor BTx623
 * [Seed reads from developmental atlas](https://www.ncbi.nlm.nih.gov/sra?term=(seed)%20AND%20SRA558539)
 
@@ -9,7 +9,7 @@
 | [SRX2775039](https://www.ncbi.nlm.nih.gov/sra/SRX2775039[accn]) | seed dry - 033-H03 | [SRR5493933](https://trace.ncbi.nlm.nih.gov/Traces?run=SRR5493933) | 24.2M | 7.3G       | 2.9Gb | 49.3% | 2017-05-02 |
 
 
-# SRA Toolkit Downloading
+## SRA Toolkit Downloading
 Use `prefetch` to download a run, in this case over *https*:
 ```
 $ prefetch SRR000001
