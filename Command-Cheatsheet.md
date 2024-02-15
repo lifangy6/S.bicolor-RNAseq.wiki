@@ -27,5 +27,5 @@ cd Sbicolor_transfer
 
 Use `scp` to copy the data from niagara to local:
 ```
-scp file USERNAME@niagara.scinet.utoronot.ca:/scratch/n/nprovart/USERNAME/ .
+scp -r USERNAME@niagara.scinet.utoronto.ca:/scratch/n/nprovart/USERNAME/path-to-files .
 ```
