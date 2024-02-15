@@ -33,6 +33,20 @@
 | July 4, 2022  | Replant into pod                                                                               |
 | July 28, 2022 | Sampling for 4th-week plant body RNAseq (1 individual/condition x 3 replicates x 2 conditions) |
 
+## 1.4 Sequencing
+| Samples       | Number of Replicates  |
+|---------------|------------------------------------------------------------------------------------------------|
+| Wild-type seeds | 3                                                                                        |
+| Plasma-treated seeds | 3       |
+| Wild-type shoots  | 3                                                                     |
+| Plasma-treated shoots | 3 |
+
+Sequencing Technology:
+* Utilized DNBSEQ Technology platform
+* Adopted a paired-end sequencing strategy
+
+Raw data (FASTQ files) migrated to the supercomputer at the SciNet HPC Consortium using the Globus platform.
+
 ***
 
 # 2. Dry Seeds
