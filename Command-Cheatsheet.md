@@ -1,11 +1,11 @@
 # Markdown
 
-## Superscript
+* Superscript
 ```
 <sup></sup>
 ```
 
-## Subscript
+* Subscript
 ```
 <sub></sub>
 ```
