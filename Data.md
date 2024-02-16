@@ -90,8 +90,8 @@ $ fastq-dump --split-files SRR000001
 
 Check [Phytozome S.bicolor v3.1.1](https://phytozome-next.jgi.doe.gov/info/Sbicolor_v3_1_1) website's *download* button for the following files:
 * `Sbicolor_454_v3.1.1.readme.txt`
-* `Sbicolor_454_v3.1.1.gene_exons.gff3.gz`>`Sbicolor_annotation.gtf`: GFF3 format representation of all mRNA sequences as above, but with exon subfeatures. Genomic coordinates are relative to the reference sequence in column 1
-* `Sbicolor_454_v3.0.1.fa.gz`>`Sbicolor_reference.fa`: Nucleotide FASTA format of the current genomic assembly
+* `Sbicolor_454_v3.1.1.gene_exons.gff3.gz`>`Sbicolor_annotation.gtf` - GFF3 format representation of all mRNA sequences as above, but with exon subfeatures. Genomic coordinates are relative to the reference sequence in column 1
+* `Sbicolor_454_v3.0.1.fa.gz`>`Sbicolor_reference.fa` - Nucleotide FASTA format of the current genomic assembly
 
 ## 3.2 Decompress & Convert
 Load modules:
