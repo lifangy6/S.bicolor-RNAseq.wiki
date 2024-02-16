@@ -1,3 +1,15 @@
+# Markdown
+
+## Superscript
+```
+<sup></sup>
+```
+
+## Subscript
+```
+<sub></sub>
+```
+
 # SciNet Niagara
 
 ## Slurm Job
