@@ -8,7 +8,7 @@
 | Number of seeds                           | 10 seeds/bed                                      |
 | Bed composition                           | paper pulp 1.2 g + water 2.7 mL in a polymer dish |
 | Light control                             | 16 hours ON / 8 hours OFF                         |
-| Photosynthetic photon flux density (PPFD) | 100 μmol m<sup>-2</sup>-2 s^-1                                |
+| Photosynthetic photon flux density (PPFD) | 100 μmol m<sup>-2</sup> s<sup>-1</sup>            |
 | Temperature                               | 28°C                                              |
 
 ## 1.2 Replanted Shoots
@@ -20,7 +20,7 @@
 | Soil composition                          | Culture soil (Sakata Super Mix, Sakata Seed Co., Tokyo, Japan): Vermiculite mixed at a ratio of 2:1 |
 | Nutrient                                  | 1000-fold diluted HYPONEX 3L added to soil 6 L                                                      |
 | Light control                             | 16 hours ON/ 8 hours OFF                                                                            |
-| Photosynthetic photon flux density (PPFD) | 80 μmol m^-2 s^-1                                                                                   |
+| Photosynthetic photon flux density (PPFD) | 80 μmol m<sup>-2</sup> s<sup>-1</sup>                                                               |
 | Temperature                               | 28°C                                                                                                |
 
 
@@ -70,14 +70,15 @@ $ prefetch SRR000001
 2016-12-01T15:52:22 prefetch.2.8.0: 1) 'SRR000001' was downloaded successfully
 ```
 
-Use `fastq-dump` to convert file to fastq:
+Use `fastq-dump` to convert file to FASTQ:
 ```
 $ fastq-dump SRR000001
+
 Read 470985 spots for SRR000001
 Written 470985 spots for SRR000001
 ```
 
-Use `fastq-dump` to convert and split paired-end fastq files:
+Use `fastq-dump` to convert and split paired-end FASTQ files:
 ```
 $ fastq-dump --split-files SRR000001
 ```
