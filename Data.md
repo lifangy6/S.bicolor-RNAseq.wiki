@@ -1,4 +1,4 @@
-# 1. Imbibied Seeds & Replanted Shoot
+# 1. Imbibied Seeds & Replanted Shoots
 
 
 ## 1.1 Imbibied Seeds
@@ -11,7 +11,7 @@
 | Photosynthetic photon flux density (PPFD) | 100 μmol m^-2 s^-1                                |
 | Temperature                               | 28°C                                              |
 
-## 1.2 Replanted Shoot
+## 1.2 Replanted Shoots
 
 | Growth in Pod                             |                                                                                                     |
 |-------------------------------------------|-----------------------------------------------------------------------------------------------------|
