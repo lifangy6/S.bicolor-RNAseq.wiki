@@ -21,8 +21,8 @@ hisat2-build -p 8 --ss splice_sites.txt --exon exons.txt reference.fa species_in
 ```
 hisat2 -p 8 --phred33 -x species_index -1 read_1.fq -2 read_1.fq -S sample.sam
 ```
-* `-p`: # of threads
-* `--phred33`: Input qualities are ASCII chars equal to the [Phred quality](http://en.wikipedia.org/wiki/Phred_quality_score) plus 33. This is also called the “Phred+33” encoding, which is used by the very latest Illumina pipelines.
-* `-x`: Index
-* `-1` & `-2`: Read 1 & read 2 for paired-end reads
-* `-S`: Output sam files
+* `-p` - # of threads
+* `--phred33` - Input qualities are ASCII chars equal to the [Phred quality](http://en.wikipedia.org/wiki/Phred_quality_score) plus 33. This is also called the “Phred+33” encoding, which is used by the very latest Illumina pipelines.
+* `-x` - Index
+* `-1` & `-2` - Read 1 & read 2 for paired-end reads
+* `-S` - Output sam files
