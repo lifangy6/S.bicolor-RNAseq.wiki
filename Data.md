@@ -8,7 +8,7 @@
 | Number of seeds                           | 10 seeds/bed                                      |
 | Bed composition                           | paper pulp 1.2 g + water 2.7 mL in a polymer dish |
 | Light control                             | 16 hours ON / 8 hours OFF                         |
-| Photosynthetic photon flux density (PPFD) | 100 μmol m^-2 s^-1                                |
+| Photosynthetic photon flux density (PPFD) | 100 μmol m^-2^ s^-1^                                |
 | Temperature                               | 28°C                                              |
 
 ## 1.2 Replanted Shoots
