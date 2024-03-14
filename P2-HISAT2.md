@@ -4,20 +4,23 @@ HISAT2 is a fast and sensitive alignment program for mapping next-generation seq
 * [HISAT2 GitHub Page](https://daehwankimlab.github.io/hisat2/)
 * [HISAT2 Manual](https://daehwankimlab.github.io/hisat2/manual/)
 
-# Convert GTF
+# Steps
+Check [hisat.sh](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/hisat2.sh) for the overall bash script used in SciNet HPC.
+
+## Convert GTF
 Convert GTF to HISAT2's known-splice-site format:
 ```
 hisat2_extract_splice_sites.py annotation.gtf > splice_sites.txt
 hisat2_extract_exons.py annotation.gtf > exons.txt
 ```
 
-# Build Index
+## Build Index
 Build the HISAT2 index:
 ```
 hisat2-build -p 8 --ss splice_sites.txt --exon exons.txt reference.fa species_index
 ```
 
-# Run HISAT2
+## Run HISAT2
 ```
 hisat2 -p 8 --phred33 -x species_index -1 read_1.fq -2 read_1.fq -S sample.sam
 ```
@@ -26,3 +29,5 @@ hisat2 -p 8 --phred33 -x species_index -1 read_1.fq -2 read_1.fq -S sample.sam
 * `-x` - Index
 * `-1` & `-2` - Read 1 & read 2 for paired-end reads
 * `-S` - Output sam files
+
+## SAM to BAM
