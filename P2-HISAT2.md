@@ -1,5 +1,5 @@
 # Introduction
-HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (both DNA and RNA) to a population of human genomes as well as to a single reference genome.
+> HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (both DNA and RNA) to a population of human genomes as well as to a single reference genome.
 
 * [HISAT2 GitHub Page](https://daehwankimlab.github.io/hisat2/)
 * [HISAT2 Manual](https://daehwankimlab.github.io/hisat2/manual/)
