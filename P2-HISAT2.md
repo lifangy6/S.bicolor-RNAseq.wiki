@@ -6,10 +6,11 @@
 
 # Procedure
 Required files (input) in the executing folder:
+* [`hisat.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/hisat2.sh) - bash script for running HISAT2
 * `Sbicolor_reference.fa` - species reference file in FASTA format
 * `Sbicolor_annotations.gtf` - species annotation file in GTF format
 * `fastq_files` - FASTQ files of all paired-end reads
-* [`hisat.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/hisat2.sh) - bash script for running HISAT2
+
 
 Output:
 * `splice_sites.txt` - generated HISAT2 splice site format
