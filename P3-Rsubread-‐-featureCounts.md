@@ -54,7 +54,7 @@ saveRDS(result$raw_counts, file = "E:/S.bicolorRNAseq/data/rds/raw_counts.rds")
 
 ## Summary
 
-Rsubread generated summary: [featureCount_summary.txt]()
+Rsubread generated summary: [featureCount_summary.txt](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/misc/featureCounts_summary.txt)
 
 |     Sample     | Total alignments | Successfully assigned alignments |   %   |
 |:--------------:|:----------------:|:--------------------------------:|:-----:|
