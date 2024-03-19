@@ -6,8 +6,8 @@
 
 # Procedure
 Required files (input) in the executing folder:
-* `Sbicolor_reference.fa` - 
-* `Sbicolor_annotations.gtf` - 
+* `Sbicolor_reference.fa` - species reference file in FASTA format
+* `Sbicolor_annotations.gtf` - species annotation file in GTF format
 * `fastq_files` - FASTQ files of all paired-end reads
 * [`hisat.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/hisat2.sh) - bash script for running HISAT2
 
