@@ -1,4 +1,4 @@
-# Introduction
+# Intro
 > Alignment, quantification and analysis of RNA sequencing data (including both bulk RNA-seq and scRNA-seq) and DNA sequenicng data (including ATAC-seq, ChIP-seq, WGS, WES etc). Includes functionality for read mapping, read counting, SNP calling, structural variant detection and gene fusion discovery. Can be applied to all major sequencing techologies and to both short and long sequence reads.
 
 * Package: [Bioconductor - Rsubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html)
