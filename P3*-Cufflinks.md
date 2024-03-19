@@ -1,4 +1,4 @@
-# Introduction
+# Intro
 
 # Procedure
 Required files (input):
