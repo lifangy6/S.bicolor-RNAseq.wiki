@@ -1,4 +1,4 @@
-Welcome to the S.bicolor-RNAseq wiki!
+Welcome to the S.bicolorRNAseq wiki!
 
 |          Pipeline 1         |        Pipeline 2        |
 |:---------------------------:|:------------------------:|
