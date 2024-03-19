@@ -12,3 +12,5 @@ Required files (input):
 
 Output:
 * `cufflinks_output` - 
+
+# Citation
