@@ -13,6 +13,17 @@ Required files (input):
 
 
 Output:
-* `cufflinks_output` - 
+* `cufflinks_4c` - Cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
+* `cufflinks_5c` - cufflinks output folder when running `cufflinks_5c.sh` (5 conditions)
+* `cufflinks_tak` - cufflinks output folder from Tak's analysis (group version)
+* `cufflinks_tak_replicates` - cufflinks output folder from Tak's analysis (separated replicates version)
+
+|         Conditions         |       Seed WT      | Seed Plasma        | Seed Dry           | Shoot WT           | Shoot Plasma       |
+|:------------------------:|:------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+|       `cufflinks_4c`       | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+|       `cufflinks_5c`       | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+|       `cufflinks_tak`      | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+| `cufflinks_tak_replicates` | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+
 
 # Citation
