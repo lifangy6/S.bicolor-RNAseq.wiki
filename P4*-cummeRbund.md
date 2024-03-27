@@ -3,6 +3,32 @@
 * Package: [cummeRbund](https://bioconductor.org/packages/release/bioc/html/cummeRbund.html)
 
 # Procedure
+Input:
+* `cufflinks_4c` - Cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
+* `cufflinks_5c` - cufflinks output folder when running `cufflinks_5c.sh` (5 conditions)
+* `cufflinks_tak` - cufflinks output folder from Tak's analysis (group version)
+* `cufflinks_tak_replicates` - cufflinks output folder from Tak's analysis (separated replicates version)
+
+|         Conditions         |       Seed WT      | Seed Plasma        | Seed Dry           | Shoot WT           | Shoot Plasma       |
+|:--------------------------:|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
+|       `cufflinks_4c`       | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+|       `cufflinks_5c`       | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+|       `cufflinks_tak`      | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+| `cufflinks_tak_replicates` | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
+
+Output:
+* Gene expression data
+* Dendrograms
+
+This process is primarily for comparing Tak's analysis result to my analysis result.
+
+|                      | `cufflinks_4c` | `cufflinks_tak` |
+|----------------------|----------------|-----------------|
+| `replicates = FALSE` | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak.png) |
+| `replicates = TRUE`  | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c_replicates.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak_replicates.png) |
+
+
+
 
 # Citation
 * Goff L, Trapnell C, Kelley D (2023). cummeRbund: Analysis, exploration, manipulation, and visualization of Cufflinks high-throughput sequencing data.. [doi:10.18129/B9.bioc.cummeRbund](https://doi.org/10.18129/B9.bioc.cummeRbund), R package version 2.44.0, https://bioconductor.org/packages/cummeRbund.
