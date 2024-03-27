@@ -1,3 +1,23 @@
+# Overview
+File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP) folder:
+* [`configuration`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/configuration) folder
+  * [`Sorghum_Plasma.priv.xml`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/Sorghum_Plasma.priv.xml) - XML file for configuration
+  * [eFP Configurator Instructions.pdf](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/eFP%20Configurator%20Instructions.pdf)
+  * [`sample_description.xlsx`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/sample_description.xlsx) - Sample description table for configuration and record
+* [`image`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/image) folder
+  * [Data and image guide for eFP Browers and ePlant.pdf](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/image/Data%20and%20image%20guide%20for%20eFP%20Browers%20and%20ePlant.pdf)
+  * eFP images...
+* [`tpm`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/tpm) folder
+  * [`databased_dry_seed_mean_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_mean_tpm.txt)
+  * [`databased_dry_seed_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_tpm.txt)
+  * [`databased_tpm.rds`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_tpm.rds)
+  * [`run_TPM.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/run_TPM.R) - R script for calculating TPM and correlation analysis
+
+
+# Image
+* Tool: [GIMP](https://www.gimp.org/)
+
+
 # TPM
 > TPM stands for transcript per million, and the sum of all TPM values is the same in all samples, such that a TPM value represents a relative expression level that, in principle, should be comparable between samples.
 
@@ -113,5 +133,4 @@ mean_tpm    0.8797852  0.8668061  0.8122952    0.8726687
 Approach 3's correlation coefficients are all above 0.8.
 
 
-# Image
-* Tool: [GIMP](https://www.gimp.org/)
+# Citation
