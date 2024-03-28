@@ -3,7 +3,7 @@ File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/m
 * [`configuration`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/configuration) folder
   * [`Sorghum_Plasma.priv.xml`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/Sorghum_Plasma.priv.xml) - XML file for configuration
   * [eFP Configurator Instructions.pdf](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/eFP%20Configurator%20Instructions.pdf)
-  * [`sample_description.xlsx`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/sample_description.xlsx) - Sample description table for configuration and record
+  * [`sample_description.xlsx`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/sample_description.xlsx) - sample description table for configuration and record
 * [`image`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/image) folder
   * [Data and image guide for eFP Browers and ePlant.pdf](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/image/Data%20and%20image%20guide%20for%20eFP%20Browers%20and%20ePlant.pdf)
   * eFP images...
