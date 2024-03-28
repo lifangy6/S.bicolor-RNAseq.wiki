@@ -1,4 +1,4 @@
-# Overview
+# Intro
 File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP) folder:
 * [`configuration`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/configuration) folder
   * [`Sorghum_Plasma.priv.xml`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/Sorghum_Plasma.priv.xml) - XML file for configuration
