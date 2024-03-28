@@ -39,6 +39,10 @@ Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_
 # Regulated Genes
 Check [`run_DE_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DE_regulated_genes.R) for the actual R script getting regulated gene lists.
 
+Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
+* [`CSV`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/CSV) - regulated genes, log2FC & p-value in CSV format
+* [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
+* [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
 
 # Citation
 * Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. [doi:10.1186/s13059-014-0550-8](https://doi.org/10.1186/s13059-014-0550-8).
