@@ -27,7 +27,7 @@ This process is primarily for comparing Tak's analysis result to my analysis res
 | `replicates = FALSE` | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak.png) |
 | `replicates = TRUE`  | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c_replicates.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak_replicates.png) |
 
-
+The dendrograms are identical.
 
 
 # Citation
