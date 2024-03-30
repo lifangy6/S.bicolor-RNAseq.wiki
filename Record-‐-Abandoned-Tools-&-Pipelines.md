@@ -217,4 +217,26 @@ Try featureCounts with different GTF files to see if there's any difference in r
 
 Alignment rates all increased a bit with `Sbicolor_gene_exons.gtf`, which seems to be due to the extra/duplicated exon lines in `Sbicolor_gene_exons.gtf`.
 
-# 6. Compare Read Counter (featureCounts & HTSeq)
+# 6. Compare Read Counter - featureCounts & HTSeq
+HTSeq results were loaded into R and processed with DESeq2 pipeline just like featureCounts, here's some comparisons:
+
+## 6.1 PCA
+|         | 2D | 3D |
+|:-------------:|:--:|:--:|
+| featureCounts | ![pca_featureCounts](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/9670c697-aa40-4fac-a5ca-263e94ba0831) | ![pca_pc3_featureCounts](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/797ae983-76a7-485a-834b-89a6c1422cb8) |
+|     HTSeq     | ![pca_HTSeq](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/c91469fb-4734-45a9-a87e-d93db00e0e15) | ![pca_pc3_HTSeq](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/d2c45455-d635-41b8-af63-0b8f2f60c403) |
+
+* Shoot (or was called plant) samples cluster together whether there's plasma
+* Seed samples with/without plasma form two separate clusters
+
+Conclusion: identical.
+
+## 6.2 Hierarchical Clustering
+| featureCounts | HTSeq |
+|:--:|:--:|
+![deseq2_hc](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/604596fb-dc09-43fc-b5db-7bc23a5c7591) | ![HTSeq_hc_euclidean](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/392b83e4-a256-459f-85fb-aa512d94d038) |
+
+Conclusion: identical.
+
+
+
