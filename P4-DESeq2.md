@@ -13,8 +13,10 @@
 
 Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_MAPlots.R) for the actual R script making MA plots.
 
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_shoot_wt_plasma.png)
+| Seed WT vs. Dry | Seed WT vs. Plasma | Shoot WT vs. Plasma |
 |:---:|:---:|:---:|
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_shoot_wt_plasma.png)
+
 
 
 # Volcano Plots
@@ -22,16 +24,24 @@ Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/
 
 Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_VolcanoPlots.R) for the actual R script making volcano plots.
 
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_shoot_wt_plasma.png)
+| Seed WT vs. Dry | Seed WT vs. Plasma | Shoot WT vs. Plasma |
 |:---:|:---:|:---:|
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_shoot_wt_plasma.png)
+
 
 
 # PCA
 > Principal component analysis, or PCA, is a statistical procedure that allows you to summarize the information content in large data tables by means of a smaller set of “summary indices” that can be more easily visualized and analyzed.
 
-Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_PCA.R) for the actual R script running PCA.
+Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_PCA.R) for the actual R script running PCA. 
 
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PCA/PCA_DESeq2_normalized_counts.png)
+| 4 Conditions (2D) | 5 Conditions (2D) |
+|:---:|:---:|
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PCA/PCA_DESeq2_normalized_counts_4c.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PCA/PCA_DESeq2_normalized_counts_5c.png) |
+| Note | **5 Conditions (3D)** |
+[`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_PCA.R) includes code that enables the display of an interactive 3D PCA plot. | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PCA/PCA_DESeq2_normalized_counts_3d.png)
+
+The PCA plots reveal distinct clustering patterns: samples from the seed dry, seed weight, and seed plasma conditions form three separate clusters, while samples from the shoot weight and shoot plasma conditions cluster together as a single group.
 
 
 # Regulated Genes
