@@ -18,7 +18,7 @@ Output:
 * `cufflinks_tak` - cufflinks output folder from Tak's analysis (group version)
 * `cufflinks_tak_replicates` - cufflinks output folder from Tak's analysis (separated replicates version)
 
-Below shows the conditions and corresponding FASTQ files that served as inputs for each run:
+The following presents the conditions along with the corresponding FASTQ files utilized as inputs for each run:
 
 |         Conditions         |       Seed WT      | Seed Plasma        | Seed Dry           | Shoot WT           | Shoot Plasma       |
 |:--------------------------:|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
