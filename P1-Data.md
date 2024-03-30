@@ -99,7 +99,7 @@ Check [Phytozome S.bicolor v3.1.1](https://phytozome-next.jgi.doe.gov/info/Sbico
 * `Sbicolor_454_v3.1.1.gene_exons.gff3.gz`>`Sbicolor_annotations.gtf` - GFF3 format representation of all mRNA sequences as above, but with exon subfeatures. Genomic coordinates are relative to the reference sequence in column 1
 * `Sbicolor_454_v3.0.1.fa.gz`>`Sbicolor_reference.fa` - Nucleotide FASTA format of the current genomic assembly
 
-## 3.2 Decompress & Convert
+## 3.2 GFF3 to GTF
 Load modules:
 ```
 module load NiaEnv/2019b
@@ -109,4 +109,27 @@ Decompress and convert GFF3 to GTF:
 ```
 zcat Sbicolor_454_v3.1.1.gene_exons.gff3.gz | gffread - -T -o Sbicolor_annotations.gtf
 ```
+The module `cufflinks` and its function `gffread` convert GFF3 to GTF. `zcat` is needed for decompression before conversion. This process is used as a bash script exercise, which can also be done by terminal commands. I suggest using terminal commands to do tasks under 10 minutes; otherwise, the server might kill them.
 
+```
+#!/bin/bash
+
+#SBATCH --job-name conversion_job
+#SBATCH --time=1:00:00
+#SBATCH --nodes=2
+#SBATCH --ntasks-per-node=40
+#SBATCH --output=conversion_output_%j.out
+
+cd $SLURM_SUBMIT_DIR
+
+# Loading modules needed
+module load NiaEnv/2019b
+module load cufflinks/2.2.1
+
+# Assigning filenames
+INPUT_GFF3_FILE="Sbicolor_454_v3.1.1.gene_exons.gff3.gz"
+OUTPUT_GTF_FILE="Sbicolor_v3.1.1_gene_exons_annotations.gtf"
+
+# Decompress and convert
+zcat $INPUT_GFF3_FILE | gffread - -T -o $OUTPUT_GTF_FILE
+```
