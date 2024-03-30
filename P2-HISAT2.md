@@ -1,10 +1,10 @@
-# Intro
+# 1. Intro
 > HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (both DNA and RNA) to a population of human genomes as well as to a single reference genome.
 
 * [HISAT2 GitHub Page](https://daehwankimlab.github.io/hisat2/)
 * [HISAT2 Manual](https://daehwankimlab.github.io/hisat2/manual/)
 
-# Procedure
+# 2. Procedure
 Required files (input) in the executing folder:
 * [`hisat.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/hisat2.sh) - bash script for running HISAT2
 * `Sbicolor_reference.fa` - species reference file in FASTA format
@@ -18,20 +18,20 @@ Output:
 * `sam_files` - aligned reads in SAM format
 * `bam_files` - aligned and sorted reads in BAM format
 
-## Convert GTF
+## 2.1 Convert GTF
 Convert GTF to HISAT2's known-splice-site format:
 ```
 hisat2_extract_splice_sites.py Sbicolor_annotations.gtf > splice_sites.txt
 hisat2_extract_exons.py Sbicolor_annotations.gtf > exons.txt
 ```
 
-## Build Index
+## 2.2 Build Index
 Build the HISAT2 index:
 ```
 hisat2-build -p 8 --ss splice_sites.txt --exon exons.txt Sbicolor_reference.fa Sbicolor_index
 ```
 
-## Run HISAT2
+## 2.3 Run HISAT2
 Align RNA-seq reads using HISAT2 (paired-end):
 ```
 # Loop through FASTQ files in the directory
@@ -48,7 +48,7 @@ done
 * `-1` & `-2` - read 1 & read 2 for paired-end reads
 * `-S` - output sam files
 
-## SAM to BAM
+## 2.4 SAM to BAM
 Convert SAM files to BAM files and sort them:
 ```
 for sam_file in "$OUTPUT_DIR"/*.sam; do
@@ -63,4 +63,3 @@ for sam_file in "$OUTPUT_DIR"/*.sam; do
 done
 ```
 
-# Citation
