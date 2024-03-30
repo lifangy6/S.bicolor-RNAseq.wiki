@@ -86,3 +86,8 @@ samtools index seed_plasma_1.bam
 samtools faidx Sbicolor_reference.fa
 # Sbicolor_reference.fa.fai
 ```
+
+# 3. IGV
+* Integrative Genomics Viewer website: https://igv.org/
+
+This part is generated with the old HISAT2 run with 4 conditions.
