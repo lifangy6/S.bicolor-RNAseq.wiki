@@ -1,8 +1,11 @@
-# Intro
+# 1. Intro
 > Allows for persistent storage, access, exploration, and manipulation of Cufflinks high-throughput sequencing data. In addition, provides numerous plotting functions for commonly used visualizations.
 * Package: [cummeRbund](https://bioconductor.org/packages/release/bioc/html/cummeRbund.html)
 
-# Procedure
+## 1.1 Citation
+* Goff L, Trapnell C, Kelley D (2023). cummeRbund: Analysis, exploration, manipulation, and visualization of Cufflinks high-throughput sequencing data.. [doi:10.18129/B9.bioc.cummeRbund](https://doi.org/10.18129/B9.bioc.cummeRbund), R package version 2.44.0, https://bioconductor.org/packages/cummeRbund.
+
+# 2. Procedure
 Input:
 * `cufflinks_4c` - Cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
 * `cufflinks_5c` - cufflinks output folder when running `cufflinks_5c.sh` (5 conditions)
@@ -20,7 +23,7 @@ Output:
 * Gene expression data
 * Dendrograms
 
-# Dendrograms
+# 3. Dendrograms
 This process is primarily for comparing Tak's analysis result to my analysis result.
 ```
 dendro_4c <- cummeRbund::csDendro(cummeRbund::genes(cuff_4c))
@@ -38,6 +41,3 @@ dendro_tak <- cummeRbund::csDendro(cummeRbund::genes(cuff_tak), replicates = T)
 Note that the sample ordering starts from 0 in cummeRbund, so `seed_wt_0` means `seed_wt_1`, `seed_wt_1` means `seed_wt_2`, `seed_wt_2` means `seed_wt_3`, and so on.
 
 The dendrograms are identical.
-
-# Citation
-* Goff L, Trapnell C, Kelley D (2023). cummeRbund: Analysis, exploration, manipulation, and visualization of Cufflinks high-throughput sequencing data.. [doi:10.18129/B9.bioc.cummeRbund](https://doi.org/10.18129/B9.bioc.cummeRbund), R package version 2.44.0, https://bioconductor.org/packages/cummeRbund.
