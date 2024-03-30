@@ -44,7 +44,15 @@ run_TPM <- function(counts, len) {
   return(tpm)
 }
 ```
-## Approach 1
+
+## Correlation Analysis
+I performed a correlation analysis between my calculated TPM values and databased TPM values from the eFP browser. Only dry seed samples' TPM values are extracted and examined.
+
+Databased TPM values:
+* [`databased_dry_seed_mean_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_mean_tpm.txt) - mean of 3 dry seed samples' TPM values
+* [`databased_dry_seed_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_tpm.txt) - 3 dry seed samples' TPM values
+
+### Approach 1
 The TPM values are calculated with all raw counts (34,128 genes) and subsetted to 28,487 identical genes for comparing to the databased TPMs.
 ```
 # APPROACH 1: Calculate then Subset
@@ -68,7 +76,7 @@ mean_tpm    0.3015503  0.5180233  0.7873856    0.4570374
 Approach 1's correlation coefficients are generally weak (<0.5). The approach must be corrected since the number of genes in the gene list affects the scale factor. The subsection should be done first, followed by the TPM calculation.
 
 
-## Approach 2
+### Approach 2
 In this approach, the raw counts are first subsetted (34,128 genes -> 28,487 genes), and then TPM is calculated.
 ```
 # APPROACH 2: Subset then calculate
@@ -99,7 +107,7 @@ Approach 2's correlation coefficients slightly increased but are still weak (~0.
 
 There's an obvious outlier that should be removed. The outlier is gene "Sobic.K044407".
 
-## Approach 3
+### Approach 3
 In this approach, first, remove the outlier, then subset and calculate TPM.
 ```
 # APPROACH 3: Remove outlier then subset then calculation
