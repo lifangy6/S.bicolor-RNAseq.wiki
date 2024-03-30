@@ -243,6 +243,11 @@ Conclusion: identical.
 
 ## 7.1 DeepVenn
 
+|             | Overlap of DESeq2 and Cufflinks DEGs | Overlap of My and Tak's Cufflinks DEGs |
+|:-----------:|:------------------------------------:|:--------------------------------------:|
+|     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
+|  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
+| Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                       |
 
 
 ## 7.2 UpsetR
