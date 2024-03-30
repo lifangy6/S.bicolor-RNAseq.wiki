@@ -77,15 +77,19 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 |     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
 |  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
 | Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                      |
-| Note | Decent overlap between DESeq2 and Cufflinks DEGs | Good overlap between My and Tak's Cufflinks DEGs |
+| Note | The majority of differentially expressed genes (DEGs) identified by DESeq2 and Cufflinks show significant overlap. | The differential expression gene sets from both My's and Tak's Cufflinks exhibit extensive overlap. |
 
 
 |  | Overlap of DESeq2 DEGs | Note |
 |:---:|:---:|:---:|
-| All | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20DEGs%20with%20all.png) | |
+| All | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20DEGs%20with%20all.png) | Significant overlap exists among differentially expressed genes (DEGs) between seed WT/Plasma and seed WT/Dry conditions. |
 
 
 ### 5.2.2 UpsetR
+> Creates visualizations of intersecting sets using a novel matrix design, along with visualizations of several common set, element and attribute related tasks [(Conway 2017)](https://doi.org/10.1093%2Fbioinformatics%2Fbtx364).
+
+* UpsetR CRAN package: https://cran.r-project.org/web/packages/UpSetR/index.html
+* Basic Usage Tutorial: https://cran.r-project.org/web/packages/UpSetR/vignettes/basic.usage.html
 
 Debugging website (just for record):
 * https://stackoverflow.com/questions/23666611/error-in-data-frame-undefined-columns-selected
