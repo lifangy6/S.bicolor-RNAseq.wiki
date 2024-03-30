@@ -44,7 +44,11 @@ Note that the sample ordering starts from 0 in cummeRbund, so `seed_wt_0` means 
 The dendrograms are identical.
 
 # 4. Regulated Genes
-```
+Check [`run_cummeRbund.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_cummeRbund.R) for the actual R script getting regulated gene lists.
 
-```
+Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
+* [`CSV`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/CSV) - regulated genes, log2FC & p-value in CSV format
+* [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
+* [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
+
 For further comparison, check the Wiki page [Record - Abandoned Tools & Pipelines Section 7. Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/Record-%E2%80%90-Abandoned-Tools-&-Pipelines#7-overlap-analysis).
