@@ -1,10 +1,10 @@
-# Intro
+# 1. Intro
 > Cufflinks assembles transcripts, estimates their abundances, and tests for differential expression and regulation in RNA-Seq samples. It accepts aligned RNA-Seq reads and assembles the alignments into a parsimonious set of transcripts. Cufflinks then estimates the relative abundances of these transcripts based on how many reads support each one, taking into account biases in library preparation protocols.
 
 * Package: [Cufflinks](https://cole-trapnell-lab.github.io/cufflinks/)
 * Function: [`cuffdiff`](https://cole-trapnell-lab.github.io/cufflinks/cuffdiff/)
 
-# Procedure
+# 2. Procedure
 Required files (input):
 * [`cufflinks_4c.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/cufflinks_4c.sh) - bash script for running `cuffdiff` with 4 conditions
 * [`cufflinks_5c.sh`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/bash/cufflinks_5c.sh) - bash script for running `cuffdiff` with 5 conditions
@@ -28,5 +28,3 @@ Below shows the conditions and corresponding FASTQ files that served as inputs f
 | `cufflinks_tak_replicates` | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
 
 The `* pipeline` is primarily used for comparing my pipeline (HISAT2 and DESeq2) to Tak's previous analysis. Therefore, `cufflinks_4c` and Tak's analysis have the same number of conditions (4 conditions) for comparison. The output folders are downloaded from the SciNet Niagara endpoint to the local RStudio project for reading and further processing (cummeRbund).
-
-# Citation
