@@ -239,4 +239,16 @@ Conclusion: identical.
 Conclusion: identical.
 
 
+# 7. Overlap Analysis
+
+## 7.1 DeepVenn
+
+## 7.2 UpsetR
+
+Debugging website (just for record):
+* https://stackoverflow.com/questions/23666611/error-in-data-frame-undefined-columns-selected
+* https://stackoverflow.com/questions/75871892/error-in-start-colend-col-argument-of-length-0-upsetr
+* https://stackoverflow.com/questions/62295398/trying-to-plot-upsetr-and-getting-an-error
+
+
 
