@@ -51,4 +51,4 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 * [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
 * [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
 
-For further comparison, check the Wiki page [P4 DESeq2 Section 5.2 Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/P4-DESeq2#52-overlap-analysis).
+For further comparison, check the Wiki page [P4 DESeq2 Section 6.2 Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/P4-DESeq2#62-overlap-analysis).
