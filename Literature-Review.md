@@ -36,7 +36,8 @@ In summary, plasma irradiation is a versatile tool for treating surfaces and mat
 
 # 3. Papers
 
-## 3.1 [Alterations of DNA Methylation Caused by Cold Plasma Treatment Restore Delayed Germination of Heat-Stressed Rice (Oryza sativa L.) Seeds](https://pubs.acs.org/doi/abs/10.1021/acsagscitech.0c00070)
+## 3.1 Suriyasak et al. 2021
+[Alterations of DNA Methylation Caused by Cold Plasma Treatment Restore Delayed Germination of Heat-Stressed Rice (Oryza sativa L.) Seeds](https://pubs.acs.org/doi/abs/10.1021/acsagscitech.0c00070)
 
 Global Warming and Rice Germination:
 
@@ -65,9 +66,11 @@ Conclusion and Implications:
 * These findings present a novel sustainable agriculture approach using cold plasma, potentially mitigating some of the challenges posed by global warming.
 
 
-## 3.2 [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
+## 3.2 Conesa et al. 2016
+[A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
 
-## 3.3 [Detection of NO3− introduced in plasma‑irradiated dry lettuce seeds using liquid chromatography‑electrospray ionization quantum mass spectrometry (LC‑ESI QMS)](https://www.nature.com/articles/s41598-022-16641-1)
+## 3.3 Okumura et al. 2022
+[Detection of NO3− introduced in plasma‑irradiated dry lettuce seeds using liquid chromatography‑electrospray ionization quantum mass spectrometry (LC‑ESI QMS)](https://www.nature.com/articles/s41598-022-16641-1)
 
 NO3− Isotope Distribution:
 
@@ -100,7 +103,8 @@ Conclusion:
 * Plasma irradiation presents an innovative method to introduce NO3− to seeds without needing water or other agents.
 * The study contributes significantly to understanding how plasma irradiation can induce seed germination.
 
-## 3.4 [Impact of atmospheric pressure plasma treated seeds on germination, morphology, gene expression and biochemical responses](https://iopscience.iop.org/article/10.35848/1347-4065/abe47d)
+## 3.4 Attri et al. 2021
+[Impact of atmospheric pressure plasma treated seeds on germination, morphology, gene expression and biochemical responses](https://iopscience.iop.org/article/10.35848/1347-4065/abe47d)
 
 Plasma and Plant Development:
 
@@ -142,13 +146,16 @@ Plasma as a Solution to Climate Change Challenges:
 * More real-world tests are required to assess CAP’s commercial application.
 
 
-## 3.5 [Non‐Thermal Plasma‐Based Technology for Soil Treatment](https://doi.org/10.1002/ppap.200400061)
+## 3.5 Stryczewska et al. 2005
+[Non‐Thermal Plasma‐Based Technology for Soil Treatment](https://doi.org/10.1002/ppap.200400061)
 
 
-## 3.6 [Optical Emission from a Pulsed Corona Discharge and Its Associated Reactions](https://iopscience.iop.org/article/10.1143/JJAP.39.1343)
+## 3.6 Teich 2000
+[Optical Emission from a Pulsed Corona Discharge and Its Associated Reactions](https://iopscience.iop.org/article/10.1143/JJAP.39.1343)
 
 
-## 3.7 [Plasma Agriculture from Laboratory to Farm: A Review](https://doi.org/10.3390/pr8081002)
+## 3.7 Attri et al. 2020
+[Plasma Agriculture from Laboratory to Farm: A Review](https://doi.org/10.3390/pr8081002)
 
 Plasma treatment has been applied to seeds, leading to modifications in physical and biochemical properties that can enhance germination, seedling growth, and yield.
 
@@ -165,7 +172,8 @@ Concerns:
 * Variable Responses: Different seed coat colours or pigments can influence the seeds’ response to plasma treatments, indicating that not all seeds may benefit equally.
 
 
-## 3.8 [The _Sorghum bicolor_ reference genome: improved assembly, gene annotations, a transcriptome atlas, and signatures of genome organization](https://doi.org/10.1111/tpj.13781)
+## 3.8 McCormick et al. 2017
+[The _Sorghum bicolor_ reference genome: improved assembly, gene annotations, a transcriptome atlas, and signatures of genome organization](https://doi.org/10.1111/tpj.13781)
 
 Sorghum Genome Sequencing Project (2005) Rationale:
 
@@ -232,4 +240,5 @@ RNA-seq Transcriptome Atlas:
 * Collection from growing and fully developed roots was focused on.
 
 
-## 3.9 [Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown](https://www.nature.com/articles/nprot.2016.095)
+## 3.9 Pertea et al. 2016
+[Transcript-level expression analysis of RNA-seq experiments with HISAT, StringTie and Ballgown](https://www.nature.com/articles/nprot.2016.095)
