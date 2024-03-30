@@ -70,11 +70,19 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 
 ### 5.2.1 DeepVenn
 
+* [DeepVenn](https://www.deepvenn.com/) - Create Area-Proportional Venn Diagrams Using the Deep Learning Framework Tensorflow.js
+
 |             | Overlap of DESeq2 and Cufflinks DEGs | Overlap of My and Tak's Cufflinks DEGs |
 |:-----------:|:------------------------------------:|:--------------------------------------:|
 |     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
 |  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
-| Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                       |
+| Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                      |
+| Note | Decent overlap between DESeq2 and Cufflinks DEGs | Good overlap between My and Tak's Cufflinks DEGs |
+
+
+|  | Overlap of DESeq2 DEGs | Note |
+|:---:|:---:|:---:|
+| All | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20DEGs%20with%20all.png) | |
 
 
 ### 5.2.2 UpsetR
