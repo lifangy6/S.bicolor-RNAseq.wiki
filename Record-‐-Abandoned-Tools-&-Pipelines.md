@@ -6,6 +6,20 @@
 wget http://opengene.org/fastp/fastp
 chmod a+x ./fastp
 ```
+Created prev_analysis directory for the previous analysis:
+* `fastp`: main function
+* `fastq_files`: directory for storing original raw fastq files
+  * `seed/shoot_plasma/wt_*_*.fq`
+  * …
+* `html`: directory for storing HTML reports
+  * `seed/shoot_plasma/wt_*.html`
+  * …
+* `jsons`: directory for storing json files
+  * `seed/shoot_plasma/wt_*.json`
+  * …
+* `processed`: directory for storing filtered fastq files (same naming pattern)
+  * `seed/shoot_plasma/wt_*_*.fq`
+  * …
 
 ```
 # Sample command for fastp function
