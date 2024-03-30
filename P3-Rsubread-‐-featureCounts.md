@@ -3,7 +3,9 @@
 
 * Package: [Bioconductor - Rsubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html)
 * Function: [`featureCounts`](https://www.rdocumentation.org/packages/Rsubread/versions/1.22.2/topics/featureCounts)
-* Citation: Liao Y, Smyth GK, Shi W (2019). “The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads.” Nucleic Acids Research, 47, e47. [doi:10.1093/nar/gkz114](https://doi.org/10.1093/nar/gkz114).
+
+Citation:
+* Liao Y, Smyth GK, Shi W (2019). “The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads.” Nucleic Acids Research, 47, e47. [doi:10.1093/nar/gkz114](https://doi.org/10.1093/nar/gkz114).
 
 # 2. Procedure
 Required files (input):
