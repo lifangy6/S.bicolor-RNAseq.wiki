@@ -63,3 +63,5 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 * [`CSV`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/CSV) - regulated genes, log2FC & p-value in CSV format
 * [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
 * [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
+
+For further comparison, check the Wiki page [Record - Abandoned Tools & Pipelines Section 7. Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/Record-%E2%80%90-Abandoned-Tools-&-Pipelines#7-overlap-analysis).
