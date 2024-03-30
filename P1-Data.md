@@ -47,7 +47,12 @@ Sequencing Technology:
 
 Raw data (FASTQ files) migrated to the supercomputer at the SciNet HPC Consortium using the Globus platform.
 
-***
+## 1.5 Quality Control
+
+### 1.5.1 FastQC
+
+### 1.5.2 Samtools - flagstat
+
 
 # 2. Dry Seeds
 * Study: Gene expression analysis of Sorghum bicolor BTx623
@@ -83,7 +88,7 @@ Use `fastq-dump` to convert and split paired-end FASTQ files:
 $ fastq-dump --split-files SRR000001
 ```
 
-***
+
 
 # 3. Phytozome
 
