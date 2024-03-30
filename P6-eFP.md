@@ -1,4 +1,4 @@
-# Intro
+# 1. Intro
 File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP) folder:
 * [`configuration`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/configuration) folder
   * [`Sorghum_Plasma.priv.xml`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/configuration/Sorghum_Plasma.priv.xml) - XML file for configuration
@@ -14,11 +14,11 @@ File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/m
   * [`run_TPM.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/run_TPM.R) - R script for calculating TPM and correlation analysis
 
 
-# Image
+# 2. Image
 * Tool: [GIMP](https://www.gimp.org/)
 
 
-# TPM
+# 3. TPM
 > TPM stands for transcript per million, and the sum of all TPM values is the same in all samples, such that a TPM value represents a relative expression level that, in principle, should be comparable between samples.
 
 The TPM calculation function is based on the formula of [RPKM, FPKM and TPM, clearly explained](https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/).
@@ -45,14 +45,14 @@ run_TPM <- function(counts, len) {
 }
 ```
 
-## Correlation Analysis
+## 3.1 Correlation Analysis
 I performed a correlation analysis between my calculated TPM values and databased TPM values from the eFP browser. Only dry seed samples' TPM values are extracted and examined.
 
 Databased TPM values:
 * [`databased_dry_seed_mean_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_mean_tpm.txt) - mean of 3 dry seed samples' TPM values
 * [`databased_dry_seed_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_tpm.txt) - 3 dry seed samples' TPM values
 
-### Approach 1
+### 3.1.1 Approach 1
 The TPM values are calculated with all raw counts (34,128 genes) and subsetted to 28,487 identical genes for comparing to the databased TPMs.
 ```
 # APPROACH 1: Calculate then Subset
@@ -76,7 +76,7 @@ mean_tpm    0.3015503  0.5180233  0.7873856    0.4570374
 Approach 1's correlation coefficients are generally weak (<0.5). The approach must be corrected since the number of genes in the gene list affects the scale factor. The subsection should be done first, followed by the TPM calculation.
 
 
-### Approach 2
+### 3.1.2 Approach 2
 In this approach, the raw counts are first subsetted (34,128 genes -> 28,487 genes), and then TPM is calculated.
 ```
 # APPROACH 2: Subset then calculate
@@ -107,7 +107,7 @@ Approach 2's correlation coefficients slightly increased but are still weak (~0.
 
 There's an obvious outlier that should be removed. The outlier is gene "Sobic.K044407".
 
-### Approach 3
+### 3.1.3 Approach 3
 In this approach, first, remove the outlier, then subset and calculate TPM.
 ```
 # APPROACH 3: Remove outlier then subset then calculation
@@ -139,6 +139,3 @@ seed_dry_3  0.8700211  0.8568043  0.8022809    0.8624846
 mean_tpm    0.8797852  0.8668061  0.8122952    0.8726687
 ```
 Approach 3's correlation coefficients are all above 0.8.
-
-
-# Citation
