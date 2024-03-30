@@ -88,7 +88,7 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 |     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
 |  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
 | Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                      |
-| Note | The majority of DEGs identified by DESeq2 and Cufflinks show significant overlap. | The differential expression gene sets from both My's and Tak's Cufflinks exhibit extensive overlap. |
+| Note | The majority of DEGs identified by DESeq2 and Cufflinks show significant overlap. | The DEG sets from both My and Tak's Cufflinks exhibit extensive overlap. |
 
 
 |  | Overlap of DESeq2 DEGs | Note |
