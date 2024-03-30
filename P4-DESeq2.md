@@ -12,7 +12,7 @@
 * [Analyzing RNA-seq data with DESeq2](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 # 2. MA Plots
-> MA plots are commonly used to represent log fold-change versus mean expression between two treatments (Figure 4). This is visually displayed as a scatter plot with base-2 log fold-change along the y-axis and normalized mean expression along the x-axis.
+> MA plots are commonly used to represent log fold-change versus mean expression between two treatments. This is visually displayed as a scatter plot with base-2 log fold-change along the y-axis and normalized mean expression along the x-axis.
 
 Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_MAPlots.R) for the actual R script making MA plots.
 
