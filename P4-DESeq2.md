@@ -1,7 +1,7 @@
 # 1. Intro
 > Estimate variance-mean dependence in count data from high-throughput sequencing assays and test for differential expression based on a model using the negative binomial distribution.
 * Package: [Bioconductor - DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
-* Check [`run_DESeq2.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2.R) for the actual R script running DESeq2.
+
 
 ## 1.1 Citation
 * Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. [doi:10.1186/s13059-014-0550-8](https://doi.org/10.1186/s13059-014-0550-8).
@@ -12,6 +12,8 @@
 * [Analyzing RNA-seq data with DESeq2](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 # 2. Procedure
+* Check [`run_DESeq2.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2.R) for the actual R script running DESeq2.
+
 Input:
 * `raw_counts.rds` - raw counts produced from featureCounts
 
@@ -19,7 +21,7 @@ Output:
 * `dds.rds` - DESeq2DataSet object
 * Up and down-regulated gene lists
 
-# 2. MA Plots
+# 3. MA Plots
 > MA plots are commonly used to represent log fold-change versus mean expression between two treatments. This is visually displayed as a scatter plot with base-2 log fold-change along the y-axis and normalized mean expression along the x-axis.
 
 Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_MAPlots.R) for the actual R script making MA plots.
@@ -37,7 +39,7 @@ In comparing seed wild type (WT) and seed dry conditions, blue points indicate g
 
 However, when comparing shoot WT with shoot plasma conditions, there are no blue points present. This absence suggests that there are no genes showing statistically significant differential expression between the two conditions in this comparison.
 
-# 3. Volcano Plots
+# 4. Volcano Plots
 > A volcano plot is constructed by plotting the negative logarithm of the p value on the y-axis (usually base 10). This results in data points with low p values (highly significant) appearing toward the top of the plot. The x-axis is the logarithm of the fold change between the two conditions.
 
 Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_VolcanoPlots.R) for the actual R script making volcano plots.
@@ -50,7 +52,7 @@ Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/ma
 * **Blue Points**: Statistically significant change in differential gene expression
 * **Red Points**: Positive/Negative change in gene expression compared to control with log2 fold change threshold of +1/-1
 
-# 4. PCA
+# 5. PCA
 > Principal component analysis, or PCA, is a statistical procedure that allows you to summarize the information content in large data tables by means of a smaller set of “summary indices” that can be more easily visualized and analyzed.
 
 Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_PCA.R) for the actual R script running PCA. 
@@ -64,9 +66,9 @@ Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_
 The PCA plots reveal distinct clustering patterns: samples from the seed dry, seed weight, and seed plasma conditions form three separate clusters, while samples from the shoot weight and shoot plasma conditions cluster together as a single group.
 
 
-# 5. Differential Gene Expression
+# 6. Differential Gene Expression
 
-## 5.1 Up & Down-regulated Genes
+## 6.1 Up & Down-regulated Genes
 Check [`run_DESeq2_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2_regulated_genes.R) for the actual R script getting regulated gene lists.
 
 Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
@@ -74,9 +76,9 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 * [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
 * [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
 
-## 5.2 Overlap Analysis
+## 6.2 Overlap Analysis
 
-### 5.2.1 DeepVenn
+### 6.2.1 DeepVenn
 
 * [DeepVenn](https://www.deepvenn.com/) - Create Area-Proportional Venn Diagrams Using the Deep Learning Framework Tensorflow.js
 
@@ -93,7 +95,7 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 | All | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20DEGs%20with%20all.png) | Significant overlap exists among differentially expressed genes (DEGs) between seed WT/Plasma and seed WT/Dry conditions. |
 
 
-### 5.2.2 UpsetR
+### 6.2.2 UpsetR
 > Creates visualizations of intersecting sets using a novel matrix design, along with visualizations of several common set, element and attribute related tasks [(Conway 2017)](https://doi.org/10.1093%2Fbioinformatics%2Fbtx364).
 
 * UpsetR CRAN package: https://cran.r-project.org/web/packages/UpSetR/index.html
