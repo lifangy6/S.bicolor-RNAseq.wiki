@@ -50,9 +50,14 @@ Raw data (FASTQ files) migrated to the supercomputer at the SciNet HPC Consortiu
 ## 1.5 Quality Control
 
 ### 1.5.1 FastQC
+> A quality control tool for high throughput sequence data
+
+* FastQC website: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+
 
 ### 1.5.2 Samtools - flagstat
 
+* Samtools flagstat manual: https://www.htslib.org/doc/samtools-flagstat.html
 
 # 2. Dry Seeds
 * Study: Gene expression analysis of Sorghum bicolor BTx623
