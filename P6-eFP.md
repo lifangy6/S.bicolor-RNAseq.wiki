@@ -93,9 +93,9 @@ mean_tpm    0.4595816  0.6469780  0.6093586    0.5611167
 ```
 Approach 2's correlation coefficients slightly increased but are still weak (~0.5). So, scatter plots are generated for outlier check:
 
-![scatter1_label](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/2a7908de-c1d9-4150-a9a1-8c60b4b3e2dd) | ![scatter2_label](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/eac7dce7-dc4e-4d5d-9104-1447277eaddb)
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/correlation_approach2_scatter1_label.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/correlation_approach2_scatter2_label.png)
 :-------------------------:|:-------------------------:
-![scatter3_label](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/7a59be6f-648c-438b-9edf-c2452008efb6) | ![scatter4_label](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/2281129d-0d0d-4c3a-a7af-16858fbeda5d)
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/correlation_approach2_scatter3_label.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/correlation_approach2_scatter4_label.png)
 
 There's an obvious outlier that should be removed. The outlier is gene "Sobic.K044407".
 
