@@ -239,23 +239,4 @@ Conclusion: identical.
 Conclusion: identical.
 
 
-# 7. Overlap Analysis
-
-## 7.1 DeepVenn
-
-|             | Overlap of DESeq2 and Cufflinks DEGs | Overlap of My and Tak's Cufflinks DEGs |
-|:-----------:|:------------------------------------:|:--------------------------------------:|
-|     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
-|  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
-| Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                       |
-
-
-## 7.2 UpsetR
-
-Debugging website (just for record):
-* https://stackoverflow.com/questions/23666611/error-in-data-frame-undefined-columns-selected
-* https://stackoverflow.com/questions/75871892/error-in-start-colend-col-argument-of-length-0-upsetr
-* https://stackoverflow.com/questions/62295398/trying-to-plot-upsetr-and-getting-an-error
-
-
 
