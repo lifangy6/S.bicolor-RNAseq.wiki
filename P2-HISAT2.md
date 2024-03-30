@@ -30,6 +30,7 @@ Build the HISAT2 index:
 ```
 hisat2-build -p 8 --ss splice_sites.txt --exon exons.txt Sbicolor_reference.fa Sbicolor_index
 ```
+This produce 8 `Sbicolor_index.*.ht2` index files that can be repeatedly used for HISAT2.
 
 ## 2.3 Run HISAT2
 Align RNA-seq reads using HISAT2 (paired-end):
@@ -48,9 +49,18 @@ done
 * `-1` & `-2` - read 1 & read 2 for paired-end reads
 * `-S` - output sam files
 
+Running & debugging:
+* If set `nodes=1`, one sample mapping takes > 1 hr (killed by 1hr time limit)
+* If set `nodes=8` (as mentioned in the paper's protocol), one sample mapping takes < 20 mins (17:50). SciNet can take a maximum of 20 nodes, so the process might be faster if I use up all the nodes, but more nodes might lead to a long queueing time.
+* Tag `--phred` in function `hisat2` is used for specifying the Phred format of the reads.
+* 15 SAM files are produced, one for each sample.
+
 ## 2.4 SAM to BAM
 Convert SAM files to BAM files and sort them:
 ```
+module load NiaEnv/2019b
+module load samtools/1.13
+
 for sam_file in "$OUTPUT_DIR"/*.sam; do
     # Extract file name without extension
     file_name=$(basename "$sam_file" .sam)
@@ -62,4 +72,17 @@ for sam_file in "$OUTPUT_DIR"/*.sam; do
     rm "$BAM_DIR/${file_name}_unsorted.bam"
 done
 ```
+* As mentioned in the [paper](https://www.nature.com/articles/nprot.2016.095), samtools with version 1.3 or newer can convert .sam to .bam in a single step. 
+* Version 1.2.1 and older need to first convert .sam to binary .bam then sort.
+* One `samtools` command takes 3-5 minutes, so it can be run in the terminal.
+* Note that multiple temporary BAM files will be created under the executing directory.
+* As a result, 15 BAM files are converted and saved under the `bam_files` directory, and ready for the next step of processing.
 
+Indexing:
+```
+samtools index seed_plasma_1.bam
+# seed_plasma_1.bam.bai
+
+samtools faidx Sbicolor_reference.fa
+# Sbicolor_reference.fa.fai
+```
