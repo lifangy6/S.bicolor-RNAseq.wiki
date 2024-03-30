@@ -56,7 +56,9 @@ Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_
 The PCA plots reveal distinct clustering patterns: samples from the seed dry, seed weight, and seed plasma conditions form three separate clusters, while samples from the shoot weight and shoot plasma conditions cluster together as a single group.
 
 
-# 5. Regulated Genes
+# 5. Differential Gene Expression
+
+## 5.1 Up & Down-regulated Genes
 Check [`run_DESeq2_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2_regulated_genes.R) for the actual R script getting regulated gene lists.
 
 Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
@@ -64,4 +66,22 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 * [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
 * [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
 
-For further comparison, check the Wiki page [Record - Abandoned Tools & Pipelines Section 7. Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/Record-%E2%80%90-Abandoned-Tools-&-Pipelines#7-overlap-analysis).
+## 5.2 Overlap Analysis
+
+### 5.2.1 DeepVenn
+
+|             | Overlap of DESeq2 and Cufflinks DEGs | Overlap of My and Tak's Cufflinks DEGs |
+|:-----------:|:------------------------------------:|:--------------------------------------:|
+|     All     | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20all.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20all.png)                                |
+|  Name-only  |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20name.png)|  ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20name.png)                                      |
+| Number-only |![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20DESeq2%20and%20Cufflinks%20DEGs%20with%20number.png)| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/DeepVenn/Overlap%20of%20My%20and%20Tak's%20Cufflinks%20DEGs%20with%20number.png)                                       |
+
+
+### 5.2.2 UpsetR
+
+Debugging website (just for record):
+* https://stackoverflow.com/questions/23666611/error-in-data-frame-undefined-columns-selected
+* https://stackoverflow.com/questions/75871892/error-in-start-colend-col-argument-of-length-0-upsetr
+* https://stackoverflow.com/questions/62295398/trying-to-plot-upsetr-and-getting-an-error
+
+
