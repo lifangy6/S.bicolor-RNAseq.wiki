@@ -57,7 +57,7 @@ The PCA plots reveal distinct clustering patterns: samples from the seed dry, se
 
 
 # 5. Regulated Genes
-Check [`run_DE_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DE_regulated_genes.R) for the actual R script getting regulated gene lists.
+Check [`run_DESeq2_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2_regulated_genes.R) for the actual R script getting regulated gene lists.
 
 Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
 * [`CSV`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/CSV) - regulated genes, log2FC & p-value in CSV format
