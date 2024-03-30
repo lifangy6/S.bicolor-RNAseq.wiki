@@ -1,4 +1,4 @@
-# Markdown
+# 1. Markdown
 
 * Superscript
 ```
@@ -13,16 +13,22 @@
 * [Table Generator](https://www.tablesgenerator.com/markdown_tables)
 
 
-# SciNet Niagara
+# 2. SciNet Niagara
 
-## Slurm Job
+## 2.1 Log in
+
+```
+ssh USERNAME@niagara.scinet.utoronto.ca
+```
+
+## 2.2 Slurm Job
 
 Use `sbatch` to submit a job:
 ```
 sbatch job_script.sh
 ```
 
-## Scratch Disk Purging
+## 2.3 Scratch Disk Purging
 
 Check the change time:
 ```
@@ -34,7 +40,7 @@ Recursively `touch` files (update ctime):
 find /path/to/directory -type f -exec touch -a {} +
 ```
 
-## Moving Data
+## 2.4 Moving Data
 First, `cd` to the desired folder under system command:
 ```
 cd Sbicolor_transfer
