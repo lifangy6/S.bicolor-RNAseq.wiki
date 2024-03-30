@@ -7,7 +7,7 @@
 
 # 2. Procedure
 Input:
-* `run_cummeRbund.R` - R script for running cummeRbund
+* [`run_cummeRbund.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_cummeRbund.R) - R script for running cummeRbund
 * `cufflinks_4c` - cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
 * `cufflinks_5c` - cufflinks output folder when running `cufflinks_5c.sh` (5 conditions)
 * `cufflinks_tak` - cufflinks output folder from Tak's analysis (group version)
