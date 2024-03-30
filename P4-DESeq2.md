@@ -1,14 +1,17 @@
-# Intro
+# 1. Intro
 > Estimate variance-mean dependence in count data from high-throughput sequencing assays and test for differential expression based on a model using the negative binomial distribution.
 * Package: [Bioconductor - DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 * Check [`run_DESeq2.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2.R) for the actual R script running DESeq2.
 
-## Tutorials & Helpful Websites
+Citation
+* Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. [doi:10.1186/s13059-014-0550-8](https://doi.org/10.1186/s13059-014-0550-8).
+
+## 1.1 Tutorials & Helpful Websites
 
 * [Introduction to DGE - ARCHIVED](https://hbctraining.github.io/DGE_workshop/lessons/05_DGE_DESeq2_analysis2.html)
 * [Analyzing RNA-seq data with DESeq2](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
-# MA Plots
+# 2. MA Plots
 > MA plots are commonly used to represent log fold-change versus mean expression between two treatments (Figure 4). This is visually displayed as a scatter plot with base-2 log fold-change along the y-axis and normalized mean expression along the x-axis.
 
 Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_MAPlots.R) for the actual R script making MA plots.
@@ -19,7 +22,7 @@ Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/
 
 
 
-# Volcano Plots
+# 3. Volcano Plots
 > A volcano plot is constructed by plotting the negative logarithm of the p value on the y axis (usually base 10). This results in data points with low p values (highly significant) appearing toward the top of the plot. The x axis is the logarithm of the fold change between the two conditions.
 
 Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_VolcanoPlots.R) for the actual R script making volcano plots.
@@ -30,7 +33,7 @@ Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/ma
 
 
 
-# PCA
+# 4. PCA
 > Principal component analysis, or PCA, is a statistical procedure that allows you to summarize the information content in large data tables by means of a smaller set of “summary indices” that can be more easily visualized and analyzed.
 
 Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_PCA.R) for the actual R script running PCA. 
@@ -44,13 +47,10 @@ Check [`run_PCA.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_
 The PCA plots reveal distinct clustering patterns: samples from the seed dry, seed weight, and seed plasma conditions form three separate clusters, while samples from the shoot weight and shoot plasma conditions cluster together as a single group.
 
 
-# Regulated Genes
+# 5. Regulated Genes
 Check [`run_DE_regulated_genes.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DE_regulated_genes.R) for the actual R script getting regulated gene lists.
 
 Up and down-regulated gene lists are stored under [`regulated_genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes) directory:
 * [`CSV`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/CSV) - regulated genes, log2FC & p-value in CSV format
 * [`genes`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes) - regulated gene lists
 * [`genes_edited`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/regulated_genes/genes_edited) - regulated gene lists without "v3.2" suffix
-
-# Citation
-* Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. [doi:10.1186/s13059-014-0550-8](https://doi.org/10.1186/s13059-014-0550-8).
