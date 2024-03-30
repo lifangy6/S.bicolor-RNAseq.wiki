@@ -149,3 +149,72 @@ cd $SLURM_SUBMIT_DIR
 echo "TopHat complete."
 ```
 * Extreme long runtime…not sure if 1 mapping can be done in 12 hours…1 mapping is definitely > 6 hrs
+
+
+# 5. Compare Annotation Files
+There are two available annotation files in Phytozome:
+* `Sbicolor_454_v3.1.1.gene.gff3.gz`: GFF3 format representation of all mRNA sequences (UTR, CDS). Genomic coordinates are relative to the reference sequence in column 1
+* `Sbicolor_454_v3.1.1.gene_exons.gff3.gz`: GFF3 format representation of all mRNA sequences as above, but with exon subfeatures. Genomic coordinates are relative to the reference sequence in column 1
+
+```
+gunzip Sbicolor_454_v3.1.1.gene.gff3.gz Sbicolor_v3.1.1_gene.gtf
+gunzip Sbicolor_454_v3.1.1.gene_exons.gff3.gz Sbicolor_v3.1.1_gene_exons.gtf
+
+module load NiaEnv/2018a
+module load gcc/7.3.0
+module load hisat2/2.1.0
+
+hisat2_extract_splice_sites.py Sbicolor_v3.1.1_gene.gtf > ss_gene.txt
+hisat2_extract_exons.py Sbicolor_v3.1.1_gene.gtf > exons_gene.txt
+
+hisat2_extract_splice_sites.py Sbicolor_v3.1.1_gene_exons.gtf > ss_gene_exons.txt
+hisat2_extract_exons.py Sbicolor_v3.1.1_gene_exons.gtf > exons_gene_exons.txt
+```
+Compare headlines of both GTF files:
+```
+$ head Sbicolor_v3.1.1_gene.gtf
+Chr01   phytozomev12    CDS     1951    2454    .       +       0       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    CDS     2473    2616    .       +       0       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    exon    11180   11531   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    11649   11732   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    11892   12152   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    12689   12786   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    12895   13000   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    13094   13182   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    13278   13400   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    13637   13908   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+
+$ head Sbicolor_v3.1.1_gene_exons.gtf
+Chr01   phytozomev12    exon    1951    2454    .       +       .       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    exon    2473    2616    .       +       .       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    CDS     1951    2454    .       +       0       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    CDS     2473    2616    .       +       0       transcript_id "Sobic.001G000100.1.v3.2"; gene_id "Sobic.001G000100.v3.2"; gene_name "Sobic.001G000100";
+Chr01   phytozomev12    exon    11180   11531   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    11649   11732   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    11892   12152   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    12689   12786   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    12895   13000   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+Chr01   phytozomev12    exon    13094   13182   .       -       .       transcript_id "Sobic.001G000200.1.v3.2"; gene_id "Sobic.001G000200.v3.2"; gene_name "Sobic.001G000200";
+```
+`Sbicolor_v3.1.1_gene_exons.gtf` has extra lines that record CDS as exon as well.
+
+Try featureCounts with different GTF files to see if there's any difference in read counting (alignment rate):
+
+|                    | Sbicolor_v3.1.1_gene.gtf | Sbicolor_v3.1.1_gene_exons.gtf |
+|--------------------|:------------------------:|:------------------------------:|
+| shoot_plasma_1.bam |           85.5%          |              88.4%             |
+| shoot_plasma_2.bam |           84.1%          |              86.8%             |
+| shoot_plasma_3.bam |           87.2%          |              89.9%             |
+| shoot_wt_1.bam     |           86.5%          |              89.3%             |
+| shoot_wt_2.bam     |           82.9%          |              85.6%             |
+| shoot_wt_3.bam     |           89.4%          |              92.3%             |
+| seed_plasma_1.bam  |           42.5%          |              44.0%             |
+| seed_plasma_2.bam  |           63.4%          |              65.7%             |
+| seed_plasma_3.bam  |           57.9%          |              60.0%             |
+| seed_wt_1.bam      |           34.3%          |              35.5%             |
+| seed_wt_2.bam      |           54.5%          |              56.4%             |
+| seed_wt_3.bam      |           37.4%          |              38.8%             |
+
+Alignment rates all increased a bit with `Sbicolor_gene_exons.gtf`, which seems to be due to the extra/duplicated exon lines in `Sbicolor_gene_exons.gtf`.
+
+# 6. Compare Read Counter (featureCounts & HTSeq)
