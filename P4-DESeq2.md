@@ -13,9 +13,8 @@
 
 Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_MAPlots.R) for the actual R script making MA plots.
 
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_dry.png)
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_plasma.png)
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_shoot_wt_plasma.png)
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_shoot_wt_plasma.png)
+|:---:|:---:|:---:|
 
 
 # Volcano Plots
@@ -23,9 +22,8 @@ Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/
 
 Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_VolcanoPlots.R) for the actual R script making volcano plots.
 
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_dry.png)
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_plasma.png)
-![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_shoot_wt_plasma.png)
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_shoot_wt_plasma.png)
+|:---:|:---:|:---:|
 
 
 # PCA
