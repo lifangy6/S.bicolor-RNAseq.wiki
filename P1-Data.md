@@ -47,17 +47,13 @@ Sequencing Technology:
 
 Raw data (FASTQ files) migrated to the supercomputer at the SciNet HPC Consortium using the Globus platform.
 
-## 1.5 Quality Control
-
-### 1.5.1 FastQC
-> A quality control tool for high throughput sequence data
+## 1.5 Quality Control - FastQC
+> A quality control tool for high throughput sequence data. FastQC aims to provide a simple way to do some quality control checks on raw sequence data coming from high throughput sequencing pipelines. It provides a modular set of analyses which you can use to give a quick impression of whether your data has any problems of which you should be aware before doing any further analysis.
 
 * FastQC website: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
 
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/QualityControl/FastQC_report.PNG)
 
-### 1.5.2 Samtools - flagstat
-
-* Samtools flagstat manual: https://www.htslib.org/doc/samtools-flagstat.html
 
 # 2. Dry Seeds
 * Study: Gene expression analysis of Sorghum bicolor BTx623
