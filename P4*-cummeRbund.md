@@ -20,15 +20,24 @@ Output:
 * Gene expression data
 * Dendrograms
 
+# Dendrograms
 This process is primarily for comparing Tak's analysis result to my analysis result.
+```
+dendro_4c <- cummeRbund::csDendro(cummeRbund::genes(cuff_4c))
+dendro_4c <- cummeRbund::csDendro(cummeRbund::genes(cuff_4c), replicates = T)
+
+dendro_tak <- cummeRbund::csDendro(cummeRbund::genes(cuff_tak))
+dendro_tak <- cummeRbund::csDendro(cummeRbund::genes(cuff_tak), replicates = T)
+```
 
 |                      | `cufflinks_4c` | `cufflinks_tak` |
 |----------------------|----------------|-----------------|
 | `replicates = FALSE` | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak.png) |
 | `replicates = TRUE`  | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_4c_replicates.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/CufflinksDendro/CuffDendro_tak_replicates.png) |
 
-The dendrograms are identical.
+Note that the sample ordering starts from 0 in cummeRbund, so `seed_wt_0` means `seed_wt_1`, `seed_wt_1` means `seed_wt_2`, `seed_wt_2` means `seed_wt_3`, and so on.
 
+The dendrograms are identical.
 
 # Citation
 * Goff L, Trapnell C, Kelley D (2023). cummeRbund: Analysis, exploration, manipulation, and visualization of Cufflinks high-throughput sequencing data.. [doi:10.18129/B9.bioc.cummeRbund](https://doi.org/10.18129/B9.bioc.cummeRbund), R package version 2.44.0, https://bioconductor.org/packages/cummeRbund.
