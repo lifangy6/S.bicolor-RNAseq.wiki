@@ -12,7 +12,7 @@
 * [Analyzing RNA-seq data with DESeq2](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 # 2. Procedure
-* Check [`run_DESeq2.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2.R) for the actual R script running DESeq2.
+Check [`run_DESeq2.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_DESeq2.R) for the actual R script running DESeq2.
 
 Input:
 * `raw_counts.rds` - raw counts produced from featureCounts
