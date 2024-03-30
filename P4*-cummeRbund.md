@@ -42,3 +42,7 @@ dendro_tak <- cummeRbund::csDendro(cummeRbund::genes(cuff_tak), replicates = T)
 Note that the sample ordering starts from 0 in cummeRbund, so `seed_wt_0` means `seed_wt_1`, `seed_wt_1` means `seed_wt_2`, `seed_wt_2` means `seed_wt_3`, and so on.
 
 The dendrograms are identical.
+
+# 4. Regulated Genes
+
+Check Wiki page [Record - Abandoned Tools & Pipelines Section 7. Overlap Analysis](https://github.com/lifangy6/S.bicolorRNAseq/wiki/Record-%E2%80%90-Abandoned-Tools-&-Pipelines#7-overlap-analysis) for further comparison.
