@@ -27,4 +27,5 @@ Below shows the conditions and corresponding FASTQ files that served as inputs f
 |       `cufflinks_tak`      | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
 | `cufflinks_tak_replicates` | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
 
-The `* pipeline` is primarily used for comparing my pipeline (HISAT2 and DESeq2) to Tak's previous analysis. Therefore, `cufflinks_4c` and Tak's analysis have the same number of conditions (4 conditions) for comparison. The output folders are downloaded from the SciNet Niagara endpoint to the local RStudio project for reading and further processing (cummeRbund).
+
+The `* pipeline` is mainly employed to juxtapose my pipeline, consisting of HISAT2 and DESeq2, with Tak's prior analysis. Consequently, `cufflinks_4c` and Tak's analysis share an equal number of conditions (4 conditions) for comparison. The output folders are transferred from the SciNet Niagara endpoint to the local RStudio project for subsequent analysis and processing using cummeRbund
