@@ -38,7 +38,9 @@ Check [`run_VolcanoPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/ma
 |:---:|:---:|:---:|
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/VolcanoPlot/Volcano_DESeq2_shoot_wt_plasma.png)
 
-
+* **Black Points**: Statistically insignificant change in differential gene expression
+* **Blue Points**: Statistically significant change in differential gene expression
+* **Red Points**: Positive/Negative change in gene expression compared to control with log2 fold change threshold of +1/-1
 
 # 4. PCA
 > Principal component analysis, or PCA, is a statistical procedure that allows you to summarize the information content in large data tables by means of a smaller set of “summary indices” that can be more easily visualized and analyzed.
