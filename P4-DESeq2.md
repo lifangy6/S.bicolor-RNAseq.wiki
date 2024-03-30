@@ -102,9 +102,14 @@ Up and down-regulated gene lists are stored under [`regulated_genes`](https://gi
 * UpsetR CRAN package: https://cran.r-project.org/web/packages/UpSetR/index.html
 * Basic Usage Tutorial: https://cran.r-project.org/web/packages/UpSetR/vignettes/basic.usage.html
 
-Debugging website (just for record):
+Check [`run_UpsetR.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_UpsetR.R) for the actual R script making UpsetR figures.
+
+| UpsetR Figures | Caption |
+|:---:|:---:|
+| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/UpsetR/upsetr_all.png) | UpsetR figure including all 14 sets (6 from DESeq2, 4 from My Cufflinks, 4 from Tak's Cufflinks) |
+| ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/UpsetR/upsetr_deseq2.png) | UpsetR figure including only 6 sets from DESeq2 |
+
+Debugging website (just for the record):
 * https://stackoverflow.com/questions/23666611/error-in-data-frame-undefined-columns-selected
 * https://stackoverflow.com/questions/75871892/error-in-start-colend-col-argument-of-length-0-upsetr
 * https://stackoverflow.com/questions/62295398/trying-to-plot-upsetr-and-getting-an-error
-
-
