@@ -1,10 +1,11 @@
-# Intro
+# 1. Intro
 > Alignment, quantification and analysis of RNA sequencing data (including both bulk RNA-seq and scRNA-seq) and DNA sequenicng data (including ATAC-seq, ChIP-seq, WGS, WES etc). Includes functionality for read mapping, read counting, SNP calling, structural variant detection and gene fusion discovery. Can be applied to all major sequencing techologies and to both short and long sequence reads.
 
 * Package: [Bioconductor - Rsubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html)
 * Function: [`featureCounts`](https://www.rdocumentation.org/packages/Rsubread/versions/1.22.2/topics/featureCounts)
+* Citation: Liao Y, Smyth GK, Shi W (2019). “The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads.” Nucleic Acids Research, 47, e47. [doi:10.1093/nar/gkz114](https://doi.org/10.1093/nar/gkz114).
 
-# Procedure
+# 2. Procedure
 Required files (input):
 * `run_featureCounts.R` - R script for running `featureCounts`
 * `Sbicolor_annotations.gtf` - species annotation file in GTF format
@@ -15,7 +16,7 @@ Output:
 * `raw_counts.rds` - generated raw counts saved in RDS format
 
 
-## Wrapper Function
+## 2.1 Wrapper Function
 ```{r}
 #' Run featureCounts on BAM files and save the results
 #' 
@@ -40,7 +41,7 @@ run_featureCounts <- function(bam_path, gtf) {
 }
 ```
 
-## Usage
+## 2.2 Usage
 ```
 bam_path <- "E:/S.bicolorRNAseq/data/misc/bam_files"
 gtf <- "E:/S.bicolorRNAseq/data/misc/Sbicolor_annotations.gtf"
@@ -52,7 +53,7 @@ saveRDS(result$fc_result, file = "E:/S.bicolorRNAseq/data/rds/fc_result.rds")
 saveRDS(result$raw_counts, file = "E:/S.bicolorRNAseq/data/rds/raw_counts.rds")
 ```
 
-## Summary
+## 2.3 Result Summary
 
 Rsubread generated summary: [featureCount_summary.txt](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/misc/featureCounts_summary.txt)
 
@@ -74,6 +75,3 @@ Rsubread generated summary: [featureCount_summary.txt](https://github.com/lifang
 |   shoot_wt_2   |     26515887     |             22700716             | 85.6% |
 |   shoot_wt_3   |     25233217     |             23299632             | 92.3% |
 
-
-# Citation
-* Liao Y, Smyth GK, Shi W (2019). “The R package Rsubread is easier, faster, cheaper and better for alignment and quantification of RNA sequencing reads.” Nucleic Acids Research, 47, e47. [doi:10.1093/nar/gkz114](https://doi.org/10.1093/nar/gkz114).
