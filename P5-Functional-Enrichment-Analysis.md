@@ -41,7 +41,7 @@ agriGO legend:
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_significant_levels_and_arrow_types.png)
 
 ## 2.1 Up-regulated
-Temporary Job ID: 319793778.1
+Temporary Job ID: 319793778.1 (likely expired after 2024/04/10)
 
 | Category | Graphical Result |
 |:---:|:---:|
@@ -51,7 +51,7 @@ Temporary Job ID: 319793778.1
 
 
 ## 2.2 Down-regulated
-Temporary Job ID: 909237963.1
+Temporary Job ID: 909237963.1 (likely expired after 2024/04/10)
 
 | Category | Graphical Result |
 |:---:|:---:|
