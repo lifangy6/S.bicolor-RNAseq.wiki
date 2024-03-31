@@ -1,5 +1,5 @@
-# 1. g:Profiler
-> [g:Profiler](http://biit.cs.ut.ee/gprofiler/) is a public web server for characterising and manipulating gene lists resulting from mining high-throughput genomic data.
+# 1. g:Profiler - g:GOSt
+> g:GOSt performs functional enrichment analysis, also known as over-representation analysis (ORA) or gene set enrichment analysis, on input gene list. It maps genes to known functional information sources and detects statistically significantly enriched terms.
 * Website: [g:GOSt](https://biit.cs.ut.ee/gprofiler/gost)
 * Paper: [g:Profiler—a web-based toolset for functional profiling of gene lists from large-scale experiments](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1933153/)
 
@@ -15,17 +15,12 @@ Converted UniProt gene IDs is saved under `S.bicolorRNAseq/data/enrichment/gProf
 * [`DESeq2_seed_wt_plasma_up_genes_converted.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/gProfiler/DESeq2_seed_wt_plasma_up_genes_converted.txt)
 * [`DESeq2_seed_wt_plasma_down_genes_converted.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/gProfiler/DESeq2_seed_wt_plasma_down_genes_converted.txt)
 
-## 1.2 g:GOSt
-> g:GOSt performs functional enrichment analysis, also known as over-representation analysis (ORA) or gene set enrichment analysis, on input gene list. It maps genes to known functional information sources and detects statistically significantly enriched terms.
-
-* Website: [g:GOSt](https://biit.cs.ut.ee/gprofiler/gost)
-
-### 1.2.1 Up-regulated
+## 1.2 Up-regulated
 Up Shotlink: https://biit.cs.ut.ee/gplink/l/ReA84uuITT
 
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/gProfiler/gProfiler_seed_wt_plasma_up.png)
 
-### 1.2.2 Down-regulated
+## 1.3 Down-regulated
 Down Shotlink: https://biit.cs.ut.ee/gplink/l/hruBecuzQT
 
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/gProfiler/gProfiler_seed_wt_plasma_down.png)
@@ -36,14 +31,23 @@ Down Shotlink: https://biit.cs.ut.ee/gplink/l/hruBecuzQT
 * Website: [agriGO v2](http://systemsbiology.cau.edu.cn/agriGOv2/)
 * [Sorghum bicolor Singular Enrichment Analysis (SEA)](http://systemsbiology.cau.edu.cn/agriGOv2/specises_analysis.php?SpeciseID=21&latin=Sorghum_bicolor)
 
+agriGO GO terms are stored as below:
+* [`agriGO_seed_wt_plasma_down_GO.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/agriGO/agriGO_seed_wt_plasma_down_GO.txt)
+* [`agriGO_seed_wt_plasma_up_GO.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/agriGO/agriGO_seed_wt_plasma_up_GO.txt)
+
+
+agriGO legend:
+
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_significant_levels_and_arrow_types.png)
+
 ## 2.1 Up-regulated
 Temporary Job ID: 319793778.1
 
 | Category | Graphical Result |
 |:---:|:---:|
-| Biological Process |  |
-| Cellular Component |  |
-| Molecular Function |  |
+| Biological Process | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_up_BP.png) |
+| Cellular Component | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_up_CC.png) |
+| Molecular Function | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_up_MF.png) |
 
 
 ## 2.2 Down-regulated
@@ -51,9 +55,9 @@ Temporary Job ID: 909237963.1
 
 | Category | Graphical Result |
 |:---:|:---:|
-| Biological Process |  |
-| Cellular Component |  |
-| Molecular Function |  |
+| Biological Process | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_down_BP.png) |
+| Cellular Component | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_down_CC.png) |
+| Molecular Function | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_down_MF.png) |
 
 # PlantRegMap
 * Website: [GO Term Enrichment](https://plantregmap.gao-lab.org/go.php)
