@@ -68,6 +68,20 @@ Advanced:
 * Number of top significant nodes to be shown: 10
 * Figure format: PNG
 
+PlantRegMap Go terms result are stored in [PlantRegMap](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/data/enrichment/PlantRegMap) folder.
+
 ## 3.1 Up-regulated
 
+| Category | Ontology Structure | Histogram |
+|:---:|:---:|:---:|
+| Biological Process | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_ontology_BP.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_histogram_BP.png) |
+| Cellular Component | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_ontology_CC.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_histogram_CC.png) |
+| Molecular Function | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_ontology_MF.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_up_histogram_MF.png) |
+
 ## 3.2 Down-regulated
+
+| Category | Ontology Structure | Histogram |
+|:---:|:---:|:---:|
+| Biological Process | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_ontology_BP.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_histogram_BP.png) |
+| Cellular Component | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_ontology_CC.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_histogram_CC.png) |
+| Molecular Function | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_ontology_MF.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/PlantRegMap/PlantRegMap_seed_wt_plasma_down_histogram_MF.png) |
