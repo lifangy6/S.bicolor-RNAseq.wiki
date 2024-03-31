@@ -13,7 +13,7 @@ Required files (input):
 
 
 Output:
-* `cufflinks_4c` - Cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
+* `cufflinks_4c` - cufflinks output folder when running `cufflinks_4c.sh` (4 conditions)
 * `cufflinks_5c` - cufflinks output folder when running `cufflinks_5c.sh` (5 conditions)
 * `cufflinks_tak` - cufflinks output folder from Tak's analysis (group version)
 * `cufflinks_tak_replicates` - cufflinks output folder from Tak's analysis (separated replicates version)
