@@ -30,12 +30,30 @@ Down Shotlink: https://biit.cs.ut.ee/gplink/l/hruBecuzQT
 
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/gProfiler/gProfiler_seed_wt_plasma_down.png)
 
-# agriGO
+# 2. agriGO
 > AgriGO v2.0 is a web-based tool and database for gene ontology analyses. It specifically focuses on agricultural species and is user-friendly. AgriGO v2.0 is designed to provide deep support to the agricultural community in the realm of ontology analyses.
 
 * Website: [agriGO v2](http://systemsbiology.cau.edu.cn/agriGOv2/)
 * [Sorghum bicolor Singular Enrichment Analysis (SEA)](http://systemsbiology.cau.edu.cn/agriGOv2/specises_analysis.php?SpeciseID=21&latin=Sorghum_bicolor)
 
+## 2.1 Up-regulated
+Temporary Job ID: 319793778.1
+
+| Category | Graphical Result |
+|:---:|:---:|
+| Biological Process |  |
+| Cellular Component |  |
+| Molecular Function |  |
+
+
+## 2.2 Down-regulated
+Temporary Job ID: 909237963.1
+
+| Category | Graphical Result |
+|:---:|:---:|
+| Biological Process |  |
+| Cellular Component |  |
+| Molecular Function |  |
 
 # PlantRegMap
 * Website: [GO Term Enrichment](https://plantregmap.gao-lab.org/go.php)
