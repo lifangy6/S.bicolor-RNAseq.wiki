@@ -59,5 +59,9 @@ Temporary Job ID: 909237963.1 (likely expired after 2024/04/10)
 | Cellular Component | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_down_CC.png) |
 | Molecular Function | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/agriGO/agriGO_seed_wt_plasma_down_MF.png) |
 
-# PlantRegMap
+# 3. PlantRegMap
 * Website: [GO Term Enrichment](https://plantregmap.gao-lab.org/go.php)
+
+## 3.1 Up-regulated
+
+## 3.2 Down-regulated
