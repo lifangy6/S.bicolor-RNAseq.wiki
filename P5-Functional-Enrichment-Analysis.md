@@ -1,0 +1,41 @@
+# 1. g:Profiler
+> [g:Profiler](http://biit.cs.ut.ee/gprofiler/) is a public web server for characterising and manipulating gene lists resulting from mining high-throughput genomic data.
+* Website: [g:GOSt](https://biit.cs.ut.ee/gprofiler/gost)
+* Paper: [g:Profiler—a web-based toolset for functional profiling of gene lists from large-scale experiments](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1933153/)
+
+## 1.1 SorGSD ID Conversion
+> SorGSD is a comprehensive database of sorghum genomic variations (SNPs and INDELs) of 289 accessions, phenotypes, practical tools, resources and critical references.
+
+g:Profiler does not take SOBIC gene IDs, so SOBIC gene IDs need to be converted into UniProt IDs first. SorGSD does this.
+
+* Website: [SorGSD ID Conversion](https://ngdc.cncb.ac.cn/sorgsd/geneconversion)
+* R script: [`run_SorGSD.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/run_SorGSD.R)
+
+Converted UniProt gene IDs is saved under `S.bicolorRNAseq/data/enrichment/gProfiler/` directory:
+* [`DESeq2_seed_wt_plasma_up_genes_converted.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/gProfiler/DESeq2_seed_wt_plasma_up_genes_converted.txt)
+* [`DESeq2_seed_wt_plasma_down_genes_converted.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/data/enrichment/gProfiler/DESeq2_seed_wt_plasma_down_genes_converted.txt)
+
+## 1.2 g:GOSt
+> g:GOSt performs functional enrichment analysis, also known as over-representation analysis (ORA) or gene set enrichment analysis, on input gene list. It maps genes to known functional information sources and detects statistically significantly enriched terms.
+
+* Website: [g:GOSt](https://biit.cs.ut.ee/gprofiler/gost)
+
+### 1.2.1 Up-regulated
+Up Shotlink: https://biit.cs.ut.ee/gplink/l/ReA84uuITT
+
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/gProfiler/gProfiler_seed_wt_plasma_up.png)
+
+### 1.2.2 Down-regulated
+Down Shotlink: https://biit.cs.ut.ee/gplink/l/hruBecuzQT
+
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/gProfiler/gProfiler_seed_wt_plasma_down.png)
+
+# agriGO
+> AgriGO v2.0 is a web-based tool and database for gene ontology analyses. It specifically focuses on agricultural species and is user-friendly. AgriGO v2.0 is designed to provide deep support to the agricultural community in the realm of ontology analyses.
+
+* Website: [agriGO v2](http://systemsbiology.cau.edu.cn/agriGOv2/)
+* [Sorghum bicolor Singular Enrichment Analysis (SEA)](http://systemsbiology.cau.edu.cn/agriGOv2/specises_analysis.php?SpeciseID=21&latin=Sorghum_bicolor)
+
+
+# PlantRegMap
+* Website: [GO Term Enrichment](https://plantregmap.gao-lab.org/go.php)
