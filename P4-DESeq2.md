@@ -32,7 +32,7 @@ Check [`run_MAPlots.R`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/r/
 ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_dry.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_seed_wt_plasma.png) | ![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/figure/MAPlot/MA_DESeq2_shoot_wt_plasma.png)
 
 * **Horizontal line at A=0**: This line represents genes with no change in expression levels between the compared conditions or groups. Points lying along this line have similar expression levels in both conditions.
-* Points: Each point on the plot corresponds to a gene. Genes with significant changes in expression levels between conditions typically stand out as points that deviate from the center line (horizontal line at A=0).
+* **Points**: Each point on the plot corresponds to a gene. Genes with significant changes in expression levels between conditions typically stand out as points that deviate from the center line (horizontal line at A=0).
 * **Grey Points**: Grey points typically represent genes that are not statistically significant in terms of differential expression between the compared conditions or groups. These genes may not meet the specified thresholds for significance, such as adjusted p-value or fold change cutoffs. They are included in the plot to provide context and show the overall distribution of gene expression levels.
 * **Blue Points**: Blue points, on the other hand, are used to highlight genes that are deemed statistically significant for differential expression. Blue points stand out from the grey background to draw attention to genes with potentially biologically meaningful changes in expression levels between conditions.
 
