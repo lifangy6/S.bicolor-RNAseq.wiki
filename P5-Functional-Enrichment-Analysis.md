@@ -62,6 +62,12 @@ Temporary Job ID: 909237963.1 (likely expired after 2024/04/10)
 # 3. PlantRegMap
 * Website: [GO Term Enrichment](https://plantregmap.gao-lab.org/go.php)
 
+Advanced:
+* Aspect: :white_check_mark: Biological Process(P)        :white_check_mark: Molecular Function(F)        :white_check_mark: Cellular Component(C)
+* Threshold: p-value ≤ 0.05
+* Number of top significant nodes to be shown: 10
+* Figure format: PNG
+
 ## 3.1 Up-regulated
 
 ## 3.2 Down-regulated
