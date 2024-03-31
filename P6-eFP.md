@@ -17,6 +17,7 @@ File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/m
 # 2. Image
 * Tool: [GIMP](https://www.gimp.org/)
 
+![](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/image/Sbicolor_eFP_v3.0.png)
 
 # 3. TPM
 > TPM stands for transcript per million, and the sum of all TPM values is the same in all samples, such that a TPM value represents a relative expression level that, in principle, should be comparable between samples.
