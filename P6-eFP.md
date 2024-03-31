@@ -8,6 +8,7 @@ File organization under [eFP](https://github.com/lifangy6/S.bicolorRNAseq/tree/m
   * [Data and image guide for eFP Browers and ePlant.pdf](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/image/Data%20and%20image%20guide%20for%20eFP%20Browers%20and%20ePlant.pdf)
   * eFP images...
 * [`tpm`](https://github.com/lifangy6/S.bicolorRNAseq/tree/main/eFP/tpm) folder
+  * [`Sbicolor_TPM.tsv`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/Sbicolor_TPM.tsv) - TPM values for eFP browser
   * [`databased_dry_seed_mean_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_mean_tpm.txt)
   * [`databased_dry_seed_tpm.txt`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_dry_seed_tpm.txt)
   * [`databased_tpm.rds`](https://github.com/lifangy6/S.bicolorRNAseq/blob/main/eFP/tpm/databased_tpm.rds)
