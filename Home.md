@@ -1,6 +1,7 @@
 # Welcome to the _Sorghum bicolor_ RNA-Seq Analysis Wiki!
 
-![BCB430 Pipelines](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/85ac823f-4b3e-4ebe-a403-4c1e47d15bac)
+![BCB430 Pipelines](https://github.com/lifangy6/S.bicolorRNAseq/assets/90292683/83aa9d3a-8eb8-472e-a774-a109f015db6f)
+
 
 # About Me
 
