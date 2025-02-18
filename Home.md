@@ -7,4 +7,4 @@
 
 * An undergraduate specializing in Bioinformatics & Computational Biology @ U of T
 * Course: BCB430Y - Advanced Special Project in Bioinformatics and Computational Biology 
-* Contact me @ fangyi.li@mail.utoronto.ca
+* Contact me @ fangyi.li@alumni.utoronto.ca
